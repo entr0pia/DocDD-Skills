@@ -1,13 +1,13 @@
 # AGENTS.md
 
-Technical guide for AI coding agents working on `DocDD`.
+Technical guide for AI coding agents working on `DocDD-Skills`.
 
 ## Repository Overview
 
-`DocDD` is an open-source Agent Skills repository providing a lightweight, model-friendly Document-Driven Development workflow and a companion UI/UX spec restraint skill. Skills, `AGENTS.md`, and `README.md` must be written in English; `README.zh-CN.md` is maintained as the Simplified Chinese companion README. All files are licensed under MIT.
+`DocDD-Skills` is an open-source Agent Skills repository providing a lightweight, model-friendly Document-Driven Development workflow and a companion UI/UX spec restraint skill. Skills, `AGENTS.md`, and `README.md` must be written in English; `README.zh-CN.md` is maintained as the Simplified Chinese companion README. All files are licensed under MIT.
 
 ```text
-DocDD/
+DocDD-Skills/
 ├── AGENTS.md                        # Repository guide (this file)
 ├── LICENSE                          # MIT License
 ├── README.md                        # English user-facing installation, usage, and philosophy

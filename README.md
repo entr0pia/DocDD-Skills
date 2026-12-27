@@ -11,17 +11,17 @@ DocDD treats concise, living Markdown as an agent's external memory and alignmen
 Install all skills globally with the [Skills CLI](https://skills.sh/):
 
 ```bash
-npx skills add entr0pia/DocDD -g
+npx skills add entr0pia/DocDD-Skills -g
 ```
 
 Or pick only the skill you need:
 
 ```bash
 # Core workflow only (ideal for CLI, backend, or library repos)
-npx skills add entr0pia/DocDD@docdd -g
+npx skills add entr0pia/DocDD-Skills@docdd -g
 
 # UI/UX contracts & anti-over-output guardrails (for UI-bearing apps)
-npx skills add entr0pia/DocDD@docdd-ui-spec -g
+npx skills add entr0pia/DocDD-Skills@docdd-ui-spec -g
 ```
 
 Omit `-g` to install into the current project instead of globally.

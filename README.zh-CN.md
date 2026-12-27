@@ -11,17 +11,17 @@ DocDD 将精炼的活文档作为 Agent 的外部记忆与对齐层：动代码�
 使用 [Skills CLI](https://skills.sh/) 全局安装全部 Skills：
 
 ```bash
-npx skills add entr0pia/DocDD -g
+npx skills add entr0pia/DocDD-Skills -g
 ```
 
 也可以按项目需要单独安装：
 
 ```bash
 # 仅核心工程文档流，适合 CLI、后端或纯库项目
-npx skills add entr0pia/DocDD@docdd -g
+npx skills add entr0pia/DocDD-Skills@docdd -g
 
 # 仅 UI/UX 契约与反过度输出护栏，适合带界面的应用
-npx skills add entr0pia/DocDD@docdd-ui-spec -g
+npx skills add entr0pia/DocDD-Skills@docdd-ui-spec -g
 ```
 
 如果只想装在当前仓库而不是全局，去掉 `-g` 即可。
