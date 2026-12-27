@@ -60,6 +60,9 @@ A quiet version of *The Bitter Lesson* is playing out in AI coding. Earlier on, 
 
 DocDD deliberately cuts the fat. Write down what the model *cannot* guess from training data—product intent, explicit non-goals, architectural invariants, tricky platform gotchas, and interface contracts—and skip the static step-by-step checklists. Let the model plan execution dynamically.
 
+### Why `[year].[quarter].[patch]` versioning?
+Frontier models practically turn over a generation every quarter now. What feels lightweight today may already feel too heavy by next quarter. Versioning by `[year].[quarter].[patch]`—like `2026.4.0`—is a built-in reminder to revisit these skills every quarter and trim whatever smarter models no longer need.
+
 ### Context rot is real
 More documentation is not better documentation. Contradictory specs, half-finished proposals left lying around, and stale file trees actively make agents dumber. That is why the fold-and-archive step matters just as much as writing the initial design: once a feature ships, promote what stays true into evergreen specs, archive the change doc with a date stamp, fix relative links, and delete anything that no longer reflects reality.
 
